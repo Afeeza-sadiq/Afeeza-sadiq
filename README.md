@@ -68,7 +68,7 @@ I have worked extensively with AWS, Docker, Kubernetes, Terraform, Jenkins, Linu
 
 ### DevOps Engineer | CommScope
 
-📍 Hyderabad | July 2022 – November 2025
+📍 Hyderabad | May 2023 – November 2025
 
 * Automated CI/CD deployment pipelines using Jenkins.
 * Managed containerized applications using Docker and Kubernetes.
