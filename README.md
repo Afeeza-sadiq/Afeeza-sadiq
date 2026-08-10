@@ -66,6 +66,15 @@ I have worked extensively with AWS, Docker, Kubernetes, Terraform, Jenkins, Linu
 
 ## 💼 Professional Experience
 
+### DevOps Engineer | 10xTechHub
+📍 Hyderabad | January 2026 – Present
+
+- Design and maintain CI/CD pipelines and cloud infrastructure across multiple environments.
+- Partner with development teams to streamline release workflows and improve deployment speed.
+- Configure monitoring and alerting for infrastructure and application metrics.
+- Contribute to infrastructure provisioning using Terraform and Docker.
+- Troubleshoot deployment and environment issues across Linux-based systems.
+
 ### DevOps Engineer | CommScope
 
 📍 Hyderabad | May 2023 – November 2025
